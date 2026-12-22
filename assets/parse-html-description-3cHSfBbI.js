@@ -1,0 +1,1 @@
+import{ar as r,ir as e}from"./explorer-DAyuw43p.js";var o=o=>{const a=e(o,{removeTags:["img","picture"]});return r(a)};export{o as parseHtmlDescription};
